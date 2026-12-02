@@ -90,7 +90,7 @@
 					{
 						"activity": "Silver to Gold",
 						"dependencyConditions": [
-							"Succeeded"
+							"Completed"
 						]
 					}
 				],
