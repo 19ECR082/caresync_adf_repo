@@ -1,6 +1,12 @@
 {
 	"name": "tamil-hospital-erode",
 	"properties": {
+		"globalParameters": {
+			"email_receipent": {
+				"type": "string",
+				"value": "manojkumarvcet@gmail.com"
+			}
+		},
 		"trustModeClaimForMi": {
 			"value": "Disabled",
 			"editable": true,
